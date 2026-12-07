@@ -1,0 +1,11 @@
+xor
+a xor a = 0
+a xor 0 = a
+a xor b xor b = a
+
+Key Idea:
+2 3 1 5
+xor
+1 2 3 4 5
+
+everyone cancels out excpet the missing number

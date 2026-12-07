@@ -1,0 +1,7 @@
+A runtime error in cses most probably means ArrayIndexOutOfBoundsException
+
+What are the common runtime errors?
+StringIndexOutOfBoundsException
+NullPointerException
+ArthimeticException
+StackOverflow

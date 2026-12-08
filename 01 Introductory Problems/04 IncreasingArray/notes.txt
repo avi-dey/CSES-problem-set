@@ -1,0 +1,2 @@
+prev = Math.max(prev, curr);
+you have to maintain the max element seen so far
